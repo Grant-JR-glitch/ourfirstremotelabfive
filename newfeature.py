@@ -5,5 +5,7 @@ def myFunc:
 
     print('We meet again')
 
+    print('How was your day?')
+
 
 myFunc
